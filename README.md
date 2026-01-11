@@ -30,7 +30,7 @@ Download from [releases](https://github.com/ImTheLeviDR/scanFiles/releases/tag/r
 Clone the repository:
 
 ```bash
-git clone https://github.com/youImTheLeviDRrname/scanFiles
+git clone https://github.com/ImTheLeviDR/scanFiles
 cd scanFiles
 ```
 

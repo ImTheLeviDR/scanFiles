@@ -2,6 +2,12 @@
 name = "dirsizes"
 version = "0.1.0"
 edition = "2021"
+authors = ["ImTheLeviDR"]
+description = "A fast Rust tool that shows how much space each subdirectory uses"
+license = "MIT"
+repository = "https://github.com/ImTheLeviDR/scanFiles"
+keywords = ["cli", "disk-usage", "filesystem", "directory-size"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 walkdir = "2"
