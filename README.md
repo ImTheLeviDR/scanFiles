@@ -43,7 +43,7 @@ cargo build --release
 The compiled binary will be located at:
 
 ```
-target/release/dirsizes
+target/release/dirsizes[.exe]
 ```
 
 ---
@@ -59,13 +59,13 @@ dirsizes
 ### Scan a specific directory
 
 ```bash
-dirsizes "C:\Users\Username"
+dirsizes ~
 ```
 
 ### Show top N largest subdirectories
 
 ```bash
-dirsizes "C:\Users\Username" 50
+dirsizes ~ 50
 ```
 
 Where:
@@ -78,7 +78,7 @@ Where:
 ## 📄 Example Output
 
 ```
-Scanned: C:\Users\Username
+Scanned: ~
 Total: 102.44 GB (0.10 TB)
 Top 10:
  1.   32.10 GB  AppData
@@ -108,14 +108,10 @@ cargo build --release
 You can optionally copy the binary into your PATH:
 
 ```bash
-cp target/release/dirsizes /usr/local/bin/
+cargo install --path . --force
 ```
 
-or Windows:
-
-```powershell
-copy .\target\release\dirsizes.exe C:\Windows\System32\
-```
+Note: On Windows, the binary will be `dirsizes.exe`. Avoid copying to system directories; use `cargo install` instead.
 
 ---
 
